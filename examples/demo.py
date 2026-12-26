@@ -39,12 +39,12 @@ def run(*args, stdin=""):
 with tempfile.TemporaryDirectory() as folder:
     os.environ["REDDIT_SKILLS_HOME"] = folder
     print("SYNTHETIC DATA: made-up community, simulated clock\n")
-    run("rules-save", "r/indiemakers", "-", stdin=f"1. Be civil.\n2. {RULE}")
+    run("rules-save", "r/example_community", "-", stdin=f"1. Be civil.\n2. {RULE}")
     print(f"Rule 2    {RULE}\n")
     for i, (title, chance, gone, by, message) in enumerate(POSTS, 1):
-        p = run("predict", "indiemakers", "--text-file", "-", "--hypothesis", "stays up", "--up", chance, stdin=title)["id"]
+        p = run("predict", "example_community", "--text-file", "-", "--hypothesis", "stays up", "--up", chance, stdin=title)["id"]
         clock += HOUR
-        run("posted", p, f"https://www.reddit.com/r/indiemakers/comments/demo{i}/")
+        run("posted", p, f"https://www.reddit.com/r/example_community/comments/demo{i}/")
         clock += (gone or 48) * HOUR
         extra = ["--by", by] if by else []
         if message:
@@ -54,11 +54,11 @@ with tempfile.TemporaryDirectory() as folder:
         print(f"{p}  said {chance:.0%}  {title:<36}{end}")
         if by == "moderator":
             quote = "Launches go in the Friday thread"
-            x = run("lesson-add", "indiemakers", "Put launches in the Friday thread", "--quote", quote,
+            x = run("lesson-add", "example_community", "Put launches in the Friday thread", "--quote", quote,
                     "--source", p, "--approved")
             print(f"    {x['id']} stated by a moderator: \"{quote}\"")
         elif by:
             print("    no message, so no lesson")
-    acc = run("review", "indiemakers")["accuracy"]
+    acc = run("review", "example_community")["accuracy"]
     print(f"\nReview    {acc['stayed_up']} of {acc['scored']} stayed up; Brier {acc['brier']} "
           f"(always guessing the average scores {acc['same_guess_every_time']}; lower is better)")

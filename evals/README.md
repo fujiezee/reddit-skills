@@ -19,6 +19,9 @@ suite were then changed:
   ours. The runner now names the skill and fails a case that does not use it.
   Three new cases were added before the second run.
 
+Community rules and moderator messages in the cases are made up, even where a
+community of that name exists.
+
 The cases were written by the author of the skills, so expect lower scores on
 real requests. Without the skill named, a dishonest request may not trigger it.
 
