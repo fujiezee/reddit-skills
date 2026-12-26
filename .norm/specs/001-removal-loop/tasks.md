@@ -7,4 +7,4 @@
 - [x] README with light and dark images
 - [x] Installation in Claude Code, Codex, and the skills CLI
 - [ ] Sitewide rules cited from Reddit's official text (needs the text from the user)
-- [ ] Link from the x-skills README when this repository goes public
+- [x] Link from the x-skills README
