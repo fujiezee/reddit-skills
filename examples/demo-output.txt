@@ -1,0 +1,13 @@
+SYNTHETIC DATA: made-up community, simulated clock
+
+Rule 2    Launches go in the Friday thread, not in their own post.
+
+P1  said 80%  I built a tiny invoicing app        removed after 2h by moderator
+    L1 stated by a moderator: "Launches go in the Friday thread"
+P2  said 90%  Friday thread: tiny invoicing app   still up after 48h
+P3  said 80%  What 30 unpaid invoices taught me   still up after 48h
+P4  said 60%  Which invoice tool do you use?      removed after 1h by automod
+    no message, so no lesson
+P5  said 80%  How I test invoices without a bank  still up after 48h
+
+Review    3 of 5 stayed up; Brier 0.218 (always guessing the average scores 0.24; lower is better)

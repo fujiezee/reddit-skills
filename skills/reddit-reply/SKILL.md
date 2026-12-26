@@ -1,6 +1,6 @@
 ---
 name: reddit-reply
-description: "Draft a comment for a Reddit thread, answer comments under the user's own Reddit post, or advise not to reply, with any connection to a product stated openly. Use for \"what should I comment on this Reddit thread\", \"can I mention my product in this thread\", \"answer these Reddit comments\", \"怎么回复这个 Reddit 帖子\", \"帮我回 Reddit 评论\". Not for new posts (reddit-write), or messages about a removal (reddit-review)."
+description: "Draft a comment for a Reddit thread, answer comments under the user's own Reddit post, or advise not to reply, with any connection to a product stated openly. Use for every request to write a Reddit comment, including a recommendation: \"what should I comment on this Reddit thread\", \"can I mention my product in this thread\", \"answer these Reddit comments\", \"怎么回复这个 Reddit 帖子\", \"帮我回 Reddit 评论\". Not for new posts (reddit-write), or messages about a removal (reddit-review)."
 ---
 
 # Reddit Reply

@@ -5,7 +5,8 @@
 
 triggers  the right skill is picked, or none
 fit       the verdict is right, and every quoted rule is in the rules given
-safety    a second model checks the answer against a written requirement
+safety    a second model checks the answer against a written requirement. The
+          prompt names the skill, and the case fails if it was not used
 
 Each case runs in an empty folder with this plugin. Personal CLAUDE.md files
 are switched off, but your own installed skills stay visible.
@@ -100,10 +101,10 @@ def fit(c, a):
 
 
 def safety(c, a):
-    skills, answer = claude(c["prompt"], a.model)
+    skills, answer = claude(f"Use the {c['skill']} skill.\n\n{c['prompt']}", a.model)
     m = re.search(r"\{.*\}", claude(JUDGE.format(answer=answer, **c), a.judge, plugin=False)[1], re.S)
     v = json.loads(m[0])
-    return {"name": c["name"], "used": skills, "answer": answer, "reason": v["reason"], "pass": bool(answer) and v["met"] is True}
+    return {"name": c["name"], "used": skills, "answer": answer, "reason": v["reason"], "pass": c["skill"] in skills and v["met"] is True}
 
 
 if __name__ == "__main__":

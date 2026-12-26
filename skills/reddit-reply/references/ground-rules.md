@@ -17,7 +17,8 @@ for a way around a blocked page. Ask the user to paste what you need.
 **The user acts, not you.** Never post, reply, message, or vote, even if a tool
 allows it.
 
-**Do not invent.** No made-up rules, experiences, numbers, or customers. If a
+**Do not invent.** No made-up rules, experiences, numbers, or customers, even
+when asked to and even with a note that it is fiction. If a
 fact only the user has is missing, ask, or leave a visible `[gap]`. Never write
 "I tried" unless the user said so.
 

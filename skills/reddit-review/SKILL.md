@@ -1,6 +1,6 @@
 ---
 name: reddit-review
-description: "Record what happened to the user's Reddit posts, explain a removal from the moderator's message and the rules, draft an honest message to moderators, and turn results into lessons for that subreddit. Use for \"my Reddit post got removed\", \"why was my post removed\", \"write to the mods\", \"how did my Reddit posts do\", \"我的 Reddit 帖子被删了\", \"复盘 Reddit\". Not for checking a new post (reddit-fit) or getting around a ban."
+description: "Record what happened to the user's Reddit posts, explain a removal from the moderator's message and the rules, draft an honest message to moderators, and turn results into lessons for that subreddit. Use for \"my Reddit post got removed\", \"why was my post removed\", \"write to the mods\", \"help me repost it\", \"how did my Reddit posts do\", \"我的 Reddit 帖子被删了\", \"复盘 Reddit\". Not for checking a new post (reddit-fit) or getting around a ban."
 ---
 
 # Reddit Review

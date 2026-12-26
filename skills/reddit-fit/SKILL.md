@@ -25,6 +25,8 @@ Read `references/ground-rules.md` and `references/reading-rules.md`.
    - each reason in one sentence, with the rule on its own line as `> exact words`
    - the edits, the right place, or the one missing fact
 
+   Use `>` only for words copied from the rules. Put suggested text in a code block.
+
 If several communities are named, give one verdict each. When asked to suggest
 communities, offer a few to look at, say you have not checked their rules, and
 judge none of them until the rules are pasted.
