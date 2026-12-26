@@ -1,0 +1,20 @@
+{
+  "name": "reddit-skills",
+  "description": "Four agent skills for Reddit: check the community's rules, predict whether a post stays up, and learn from removals.",
+  "version": "0.1.0",
+  "author": {
+    "name": "fujiezee",
+    "url": "https://github.com/fujiezee"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/fujiezee/reddit-skills",
+  "repository": "https://github.com/fujiezee/reddit-skills",
+  "keywords": [
+    "reddit",
+    "subreddit",
+    "community",
+    "writing",
+    "moderation",
+    "agent-skills"
+  ]
+}
