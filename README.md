@@ -78,6 +78,8 @@ share is also seen by the AI agent you use.
 
 - [x-skills](https://github.com/fujiezee/x-skills): predict each X (Twitter)
   post, check the real numbers, and keep what works for your account.
+- [xiaohongshu-skills](https://github.com/fujiezee/xiaohongshu-skills): turn
+  real experience into Xiaohongshu (RedNote) notes, and learn from your numbers.
 
 ## Development
 
