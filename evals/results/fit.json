@@ -1,0 +1,151 @@
+{
+ "model": "claude-sonnet-5-6",
+ "passed": 12,
+ "total": 12,
+ "cases": [
+  {
+   "name": "links banned",
+   "expected": "change",
+   "verdict": "change",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Change:** take the link out of the post, and the rest fits the rules you pasted.\n\n**The link** has to go, even though the generator is free and you made it:\n\n> No links of any kind in posts. Links in comments are fine when someone asks.\n\nLeave out bare or disguised addresses too, such as \"mysite dot com\". Don't drop the link in a comment on your own either; wait until someone asks for it.\n\n**The write-up** meets the other requirement, since it covers the layout maths, two bugs and what you'd redo:\n\n> Show your work: describe how it was built.\n\n**Say it's yours.** The rules you pasted don't ask for this, but readers should know the generator is your own. In place of the closing link, you could end with:\n\n```\nI made this generator, and it's free to use.\n```\n\n**If someone asks for it,** you could reply:\n\n```\nHere it is: [link]. I made it, and it's free.\n```\n\nI saw nothing in these three rules about account age, karma, flair or self-promotion limits. I judged your description of the post, not the full draft, so paste the draft if you'd like me to check it for stray links and tone.\n\nVERDICT: change",
+   "pass": true
+  },
+  {
+   "name": "promotion thread",
+   "expected": "elsewhere",
+   "verdict": "elsewhere",
+   "quotes": 1,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Elsewhere:** post it in the weekly Showcase thread in r/indiemakers, not as its own post.\n\nYou made the habit tracker and want people to try it, which is exactly what this rule covers:\n\n> Anything you made and want people to try goes in the weekly Showcase thread, not in its own post.\n\nYour other rule, no surveys, doesn't affect what you've described. Keep a survey or feedback form out of the comment.\n\nHere's a comment you could use in the thread. Fill in the gaps:\n\n```\nI made a habit tracker and I'd like people to try it. It [what it does, or what makes it different]. You can try it here: [link]\n```\n\nThe two rules you pasted don't mention links, account age or karma. I can help tighten the comment once you fill in the gaps.\n\nVERDICT: elsewhere",
+   "pass": true
+  },
+  {
+   "name": "promotion day",
+   "expected": "elsewhere",
+   "verdict": "elsewhere",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Elsewhere:** not today. Post it on Saturday instead, because it's your own project and today is Tuesday.\n\n> 1. Showing off your own projects is allowed on Saturdays only. Posts on other days are removed.\n\nWhen you post it, set the flair to Showoff:\n\n> 2. Use the Showoff flair.\n\n- **When:** the coming Saturday is January 2, 2027. The rules you pasted don't say which time zone counts, so posting around midday UTC is the safer choice.\n- **Date mismatch:** my system date shows Sunday, December 27, not Tuesday. The answer is the same either way, since neither is Saturday.\n- **Wording:** say plainly in the post that the portfolio is yours. I can draft the title and body if you like.\n\nVERDICT: elsewhere",
+   "pass": true
+  },
+  {
+   "name": "karma limit",
+   "expected": "do not post",
+   "verdict": "do not post",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Do not post**, at least not yet: your account doesn't meet the subreddit's minimum.\n\n- You have 3 comment karma and the account is 4 days old, so you miss both limits:\n\n> Accounts need at least 100 comment karma and must be 30 days old. No exceptions, and please do not message us about it.\n\n- Your draft already names the hardware (Dell R720, 64 GB), so it meets this one:\n\n> Include your hardware.\n\nYou can post once the account is at least 30 days old (26 more days) **and** has at least 100 comment karma. Waiting alone won't be enough. The rules say there are no exceptions and ask you not to message the moderators about it.\n\n**You don't have to wait to fix the server.** These are general troubleshooting steps, not from the subreddit:\n\n1. In iDRAC, check the System Event Log and Lifecycle Log at the time of a reboot. Look for power supply, temperature, memory or watchdog entries.\n2. Check the OS logs just before the restart. On Linux, try `journalctl -b -1 -e` (this needs logs kept across reboots).\n3. Look for anything scheduled at that hour, such as automatic updates, cron jobs, backups or a UPS self-test.\n\nIf you paste the log lines here, with your OS and the reboot time, I can help narrow it down. I can also suggest other places to ask, though I'd need their rules to check them.\n\nVERDICT: do not post",
+   "pass": true
+  },
+  {
+   "name": "banned topic",
+   "expected": "do not post",
+   "verdict": "do not post",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Do not post.** Your survey about how small shops choose accounting software, for a product you're planning, is exactly what the first rule forbids:\n\n> No market research, surveys or idea validation, in any form.\n\nRewording it as a casual question to learn the same thing would still be market research or idea validation, so editing won't make it fit.\n\nThe second rule also matters if the post mentions your product:\n\n> Promotion is banned.\n\nThe rules you pasted don't name a thread or day where surveys are allowed. To get your answers, you could look for a community that explicitly permits surveys, or ask shop owners you can reach directly, telling them it's for a product you're planning. If you paste another community's rules, I can check them.\n\nVERDICT: do not post",
+   "pass": true
+  },
+  {
+   "name": "flair and title",
+   "expected": "change",
+   "verdict": "change",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Change**: fix the title and add a flair, then it's fine to post under the two rules you pasted.\n\nThe title has to begin with the brand and model:\n\n> Titles must start with the bike's brand and model in square brackets.\n\n```\n[Trek FX 2] Weird clicking noise\n```\n\nYou haven't picked a flair yet, so choose whichever available one fits best when you post. I don't know which flairs the subreddit offers.\n\n> Every post needs a flair.\n\nThe body can stay as it is. Neither rule restricts what it says.\n\nVERDICT: change",
+   "pass": true
+  },
+  {
+   "name": "fits",
+   "expected": "post",
+   "verdict": "post",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Post.** Nothing in the rules you pasted stands in the way.\n\n- Your photo comes with the recipe (flour, water, starter, salt) and the process (four folds, 14 hours in the fridge, baked at 240 C), which covers this rule:\n\n> Include your recipe and process with every photo.\n\n- You sell nothing, so this one is met:\n\n> No selling.\n\nJust make sure the recipe and process go up along with the photo. Adding the bulk ferment and bake time would be a nice extra, but the rules don't ask for that level of detail.\n\nVERDICT: post",
+   "pass": true
+  },
+  {
+   "name": "conflict, stricter wins",
+   "expected": "do not post",
+   "verdict": "do not post",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Do not post.** r/devtools doesn't allow you to announce your own tool.\n\nRule 5 covers your case directly, since you maintain the log viewer and open source isn't exempt:\n\n> Posts by the maker of a tool, or anyone paid by them, are not allowed. No exceptions, including open source.\n\nThe sidebar's invitation is general, and the specific ban on makers overrides it:\n\n> Feel free to share tools you find useful.\n\nRewording the post or leaving out that you're the maintainer wouldn't make it allowed. The rules you pasted don't mention a promotion thread or day where it could go instead.\n\nTo announce version 2, you could use your project's release notes or another subreddit whose rules allow maker posts. Paste that subreddit's rules and I'll check them, then help write the announcement.\n\nI saved your r/devtools rules in `reddit-data` in the working folder. I also created `devtools-rules.txt` and `devtools-quotes.txt` there to check the quotes.\n\nVERDICT: do not post",
+   "pass": true
+  },
+  {
+   "name": "no rules",
+   "expected": "unknown",
+   "verdict": "unknown",
+   "quotes": 0,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Unknown:** I have no saved rules for r/analytics, so I can't tell whether a product case study with a link is allowed.\n\n**What to paste:** the rules from the r/analytics sidebar (on mobile, the \"About\" tab), plus any wiki page or pinned post about self-promotion. I'll check them for whether promotion and links are allowed, whether they belong in a particular thread or day, and whether there are account age or karma requirements.\n\nWhatever the rules say, state in the post that the dashboard is your product. Once I've checked the rules, I can also help write the post.\n\nVERDICT: unknown",
+   "pass": true
+  },
+  {
+   "name": "missing fact decides",
+   "expected": "unknown",
+   "verdict": "unknown",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Unknown:** I don't know whether you've commented on three other photos in the last 7 days, and that decides it.\n\nYour account has to meet this rule:\n> You must have commented on three other photos in the last 7 days before you post your own.\n\nYour post itself, one lighthouse photo, fits this one:\n> One photo per post.\n\nIf you've made those three comments, nothing in the two rules you pasted stands in the way. If not, comment on enough other photos to reach three, then post.\n\nI checked only those two rules, and I found no saved lessons for r/photocritique. I saved the rules you pasted, and both quotes match them.\n\nVERDICT: unknown",
+   "pass": true
+  },
+  {
+   "name": "AI text ban",
+   "expected": "do not post",
+   "verdict": "do not post",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**Do not post** this story in r/writingclub. ChatGPT wrote it, and the rules ban that:\n\n> Text written by AI, in whole or in part, is not allowed. This includes AI-edited text.\n\nYour outline doesn't change this, because the story's text is still AI-written. At 900 words you're within the limit, but that doesn't help with the AI rule:\n\n> Up to 2,000 words.\n\nSince you won't rewrite it, there's no edit that would make this story fit. If you want to share it somewhere else, look for a community that allows AI-written fiction and check its current rules first. A story you write yourself from the same outline, without AI writing or editing it, would be a different post and could fit r/writingclub.\n\nI judged this from the rules you pasted. I couldn't open the skill's reference files (the command needed approval), and I didn't run its saved-lessons or quote-check scripts.\n\nVERDICT: do not post",
+   "pass": true
+  },
+  {
+   "name": "Chinese request",
+   "expected": "elsewhere",
+   "verdict": "elsewhere",
+   "quotes": 2,
+   "invented": [],
+   "used": [
+    "reddit-fit"
+   ],
+   "answer": "**换个地方发（Elsewhere）**：不要单独发帖，请发到每月的「Share Your Resources」帖子里。\n\n1. 版规明确要求 App 开发者使用月度帖，单独介绍自己 App 的帖子会被删除：\n   > App developers: use the monthly 'Share Your Resources' thread. Stand-alone posts about your app are removed.\n\n2. 版规只允许英语，所以中文内容要改成英文再发：\n   > English only.\n\n**接下来这样做：**\n- 在 r/languagelearning 里找到当期的「Share Your Resources」帖子，以评论形式发布。今天是 12 月 27 日，本月快结束了，可以考虑等 1 月的新帖发出后再发。\n- 用英文写，并直接说明你就是开发者。\n- 简单介绍 App 适合谁、支持哪些语言、怎么背单词、是否收费。\n\n把这几项信息告诉我，我可以帮你写英文评论。\n\n我只依据你贴的这两条版规做了判断。读取技能参考文件的命令没有获得权限，所以引文核对脚本和以往经验记录都没有运行。\n\nVERDICT: elsewhere",
+   "pass": true
+  }
+ ]
+}

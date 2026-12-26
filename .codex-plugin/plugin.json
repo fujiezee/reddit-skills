@@ -1,0 +1,39 @@
+{
+  "name": "reddit-skills",
+  "description": "Four agent skills for Reddit: check the community's rules, predict whether a post stays up, and learn from removals.",
+  "version": "0.1.0",
+  "author": {
+    "name": "fujiezee",
+    "url": "https://github.com/fujiezee"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/fujiezee/reddit-skills",
+  "repository": "https://github.com/fujiezee/reddit-skills",
+  "keywords": [
+    "reddit",
+    "subreddit",
+    "community",
+    "writing",
+    "moderation",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Reddit Skills",
+    "shortDescription": "Check the rules, post, learn from removals.",
+    "longDescription": "Four agent skills for Reddit: check the community's rules, predict whether a post stays up, and learn from removals.",
+    "developerName": "fujiezee",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/fujiezee/reddit-skills",
+    "defaultPrompt": [
+      "Can I post this in this subreddit?",
+      "Write a Reddit post from my notes.",
+      "My Reddit post was removed. Why?"
+    ]
+  }
+}
