@@ -80,6 +80,8 @@ share is also seen by the AI agent you use.
   post, check the real numbers, and keep what works for your account.
 - [xiaohongshu-skills](https://github.com/fujiezee/xiaohongshu-skills): turn
   real experience into Xiaohongshu (RedNote) notes, and learn from your numbers.
+- [launch-skills](https://github.com/fujiezee/launch-skills): decide whether a
+  product is ready for Show HN or Product Hunt, prepare, and read the result.
 
 ## Development
 
