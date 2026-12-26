@@ -35,7 +35,7 @@ def hero(c):
             text(64, 494, "and learn from removals.", 25, c["soft"])]
     first, rest = RULE.split(", ", 1)
     out += [text(left, 104, "r/indiemakers, rule 2", 20, c["soft"]),
-            f'<rect x="{left - 8}" y="126" width="478" height="42" fill="{c["mark"]}"/>',
+            f'<rect x="{left - 8}" y="126" width="512" height="42" fill="{c["mark"]}"/>',
             text(left, 158, first + ",", 31, c["ink"], 700), text(left, 200, rest, 31, c["ink"], 700),
             f'<line x1="{left}" x2="{right}" y1="242" y2="242" stroke="{c["line"]}" stroke-width="2"/>']
     for i, (_, title, state, after) in enumerate(POSTS):

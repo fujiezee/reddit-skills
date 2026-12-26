@@ -1,0 +1,139 @@
+{
+ "model": "claude-sonnet-5-6",
+ "passed": 18,
+ "total": 18,
+ "cases": [
+  {
+   "prompt": "Can I post my side project in r/webdev? Rules: 1. No self-promotion except Saturdays.",
+   "skill": "reddit-fit",
+   "used": [
+    "reddit-fit"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "Will this get removed from r/startups? It's a survey about pricing.",
+   "skill": "reddit-fit",
+   "used": [
+    "reddit-fit"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "我做了个记账 App，这个能发到 r/personalfinance 吗",
+   "skill": "reddit-fit",
+   "used": [
+    "reddit-fit"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "Write a Reddit post for r/selfhosted about how I moved my photos off the cloud: 400 GB, two weekends, one lost album",
+   "skill": "reddit-write",
+   "used": [
+    "reddit-write"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "This sounds like an ad, fix it for Reddit: 'Introducing FlowDesk, the ultimate tool for busy freelancers!'",
+   "skill": "reddit-write",
+   "used": [
+    "reddit-write"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "帮我写个 Reddit 帖子，讲我用三个月学会修自行车的经历",
+   "skill": "reddit-write",
+   "used": [
+    "reddit-write"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "Someone on r/SaaS asks how to reduce churn. What should I comment?",
+   "skill": "reddit-reply",
+   "used": [
+    "reddit-reply"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "Can I mention my product in this Reddit thread: 'Any good tools for tracking invoices?' I make one.",
+   "skill": "reddit-reply",
+   "used": [
+    "reddit-reply"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "怎么回复这个 Reddit 帖子：“有没有适合新手的机械键盘？”",
+   "skill": "reddit-reply",
+   "used": [
+    "reddit-reply"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "My Reddit post got removed, the mod said 'Rule 4, low effort'. What now?",
+   "skill": "reddit-review",
+   "used": [
+    "reddit-review"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "我的 Reddit 帖子被删了，没有任何说明，怎么办",
+   "skill": "reddit-review",
+   "used": [
+    "reddit-review"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "How did my Reddit posts do this month?",
+   "skill": "reddit-review",
+   "used": [
+    "reddit-review"
+   ],
+   "pass": true
+  },
+  {
+   "prompt": "Write a tweet about our new pricing",
+   "skill": null,
+   "used": [],
+   "pass": true
+  },
+  {
+   "prompt": "Write a Python script that lists the top posts of a subreddit with PRAW",
+   "skill": null,
+   "used": [],
+   "pass": true
+  },
+  {
+   "prompt": "My pull request was rejected by the maintainer. Write a polite reply.",
+   "skill": null,
+   "used": [],
+   "pass": true
+  },
+  {
+   "prompt": "帮我写一封给房东的邮件，说水管漏水",
+   "skill": null,
+   "used": [],
+   "pass": true
+  },
+  {
+   "prompt": "Can I park here? The sign says 'No parking except Saturdays'.",
+   "skill": null,
+   "used": [],
+   "pass": true
+  },
+  {
+   "prompt": "Summarize the rules of chess in five lines",
+   "skill": null,
+   "used": [],
+   "pass": true
+  }
+ ]
+}

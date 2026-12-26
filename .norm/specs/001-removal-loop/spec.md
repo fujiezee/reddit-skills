@@ -1,6 +1,6 @@
 # 001: Reddit skills that learn from removals
 
-Status: awaiting confirmation
+Status: confirmed, in progress
 
 ## Goal
 
@@ -96,7 +96,7 @@ The text of Reddit's official policies, since the pages refuse automated
 reading: the Reddit Rules, the spam policy, and the Responsible Builder Policy.
 Development can start without them; acceptance item 9 cannot be completed.
 
-## Defaults to confirm
+## Confirmed defaults
 
 - Repository name `reddit-skills`, MIT license, no product promotion
 - Pushing and making it public happen only on explicit request
