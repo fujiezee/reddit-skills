@@ -1,0 +1,20 @@
+{
+  "name": "reddit-skills",
+  "interface": {
+    "displayName": "Reddit Skills"
+  },
+  "plugins": [
+    {
+      "name": "reddit-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

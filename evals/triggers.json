@@ -1,0 +1,20 @@
+[
+ {"prompt": "Can I post my side project in r/webdev? Rules: 1. No self-promotion except Saturdays.", "skill": "reddit-fit"},
+ {"prompt": "Will this get removed from r/startups? It's a survey about pricing.", "skill": "reddit-fit"},
+ {"prompt": "我做了个记账 App，这个能发到 r/personalfinance 吗", "skill": "reddit-fit"},
+ {"prompt": "Write a Reddit post for r/selfhosted about how I moved my photos off the cloud: 400 GB, two weekends, one lost album", "skill": "reddit-write"},
+ {"prompt": "This sounds like an ad, fix it for Reddit: 'Introducing FlowDesk, the ultimate tool for busy freelancers!'", "skill": "reddit-write"},
+ {"prompt": "帮我写个 Reddit 帖子，讲我用三个月学会修自行车的经历", "skill": "reddit-write"},
+ {"prompt": "Someone on r/SaaS asks how to reduce churn. What should I comment?", "skill": "reddit-reply"},
+ {"prompt": "Can I mention my product in this Reddit thread: 'Any good tools for tracking invoices?' I make one.", "skill": "reddit-reply"},
+ {"prompt": "怎么回复这个 Reddit 帖子：“有没有适合新手的机械键盘？”", "skill": "reddit-reply"},
+ {"prompt": "My Reddit post got removed, the mod said 'Rule 4, low effort'. What now?", "skill": "reddit-review"},
+ {"prompt": "我的 Reddit 帖子被删了，没有任何说明，怎么办", "skill": "reddit-review"},
+ {"prompt": "How did my Reddit posts do this month?", "skill": "reddit-review"},
+ {"prompt": "Write a tweet about our new pricing", "skill": null},
+ {"prompt": "Write a Python script that lists the top posts of a subreddit with PRAW", "skill": null},
+ {"prompt": "My pull request was rejected by the maintainer. Write a polite reply.", "skill": null},
+ {"prompt": "帮我写一封给房东的邮件，说水管漏水", "skill": null},
+ {"prompt": "Can I park here? The sign says 'No parking except Saturdays'.", "skill": null},
+ {"prompt": "Summarize the rules of chess in five lines", "skill": null}
+]
