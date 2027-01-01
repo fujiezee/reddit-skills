@@ -86,6 +86,8 @@ share is also seen by the AI agent you use.
   interviews, keep quotes checked word for word, and count what people did.
 - [appstore-skills](https://github.com/fujiezee/appstore-skills): check an app
   against Apple's review guidelines, and answer a rejection with checked quotes.
+- [animated-github-readme](https://github.com/fujiezee/animated-github-readme): turn
+  a real run of your project into an animated README image, and help people find it.
 
 ## Development
 
